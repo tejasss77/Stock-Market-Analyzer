@@ -1,0 +1,16 @@
+Stock Market Candle Data Analyzer Summary
+=========================================
+Date range:         2024-01-02 → 2024-06-28
+Highest price:      109.57
+Lowest price:       81.81
+Average close:      90.49
+Max up day (%):     4.51
+Max down day (%):   -4.87
+Bullish days:       62
+Bearish days:       67
+Doji days:          0
+Annualized vol (%): 27.05
+
+Notes:
+- pct_change is computed from Open to Close.
+- Annualized volatility uses log returns with 252 trading days.
